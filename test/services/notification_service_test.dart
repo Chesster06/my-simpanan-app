@@ -38,6 +38,7 @@ void main() {
         dueDate: dueDate,
         leadDays: 3,
         alertHour: 9,
+        referenceNow: DateTime(2026, 11, 1, 8, 0),
       );
 
       expect(alertDate, isNotNull);
@@ -55,6 +56,7 @@ void main() {
         dueDate: dueDate,
         leadDays: 0,
         alertHour: 8,
+        referenceNow: DateTime(2026, 11, 1, 8, 0),
       );
 
       expect(alertDate, isNotNull);
